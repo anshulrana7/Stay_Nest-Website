@@ -81,6 +81,12 @@ StayNest is a full-stack hotel booking web application that allows users to expl
 
 ---
 
+###Create New Listing (Stay your Home)
+<img width="1917" height="942" alt="image" src="https://github.com/user-attachments/assets/fda9f443-dd4f-4ef5-953a-92f7df40790f" />
+
+
+---
+
 ### 🔍 Hotel Details Page
 
 <img width="1917" height="932" alt="image" src="https://github.com/user-attachments/assets/fa0b9fc3-3afe-45db-8106-40378c94bb37" />
